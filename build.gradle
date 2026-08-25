@@ -105,3 +105,8 @@ spotless {
 
 // build 할 때 spotlessApply를 실행하여 자동으로 코드의 양식을 맞춤
 build.dependsOn 'spotlessApply'
+
+bootRun {
+	String activeProfile = System.properties['spring.profiles.active']
+	systemProperty "spring.profiles.active", activeProfile
+}
