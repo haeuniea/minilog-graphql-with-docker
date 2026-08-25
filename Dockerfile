@@ -1,5 +1,5 @@
 # Docker 이미지 빌드를 위한 베이스 이미지 설정
-FROM openjdk:21-jdk-slim
+FROM eclipse-temurin:21-jdk-jammy
 
 # /tmp 디렉터리를 볼륨으로 설정
 VOLUME /tmp
